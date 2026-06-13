@@ -1,0 +1,4 @@
+interface:
+  display_name: "English Vocabulary Analysis"
+  short_description: "Analyze and log English vocabulary in Chinese"
+  default_prompt: "Use $english-vocabulary-analysis to directly analyze and record an English word in Chinese."
